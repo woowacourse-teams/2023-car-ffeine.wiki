@@ -5,4 +5,4 @@
 
 [시스템 ERD]
 
-
+<img width="1015" alt="스크린샷 2023-08-31 오후 3 23 50" src="https://github.com/woowacourse-teams/2023-car-ffeine/assets/101039161/78c78608-c7c1-4c56-bceb-c8be6d591348">
